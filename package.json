@@ -1,0 +1,8 @@
+{
+  "name": "nodejs-course-a",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "start:worker": "node app-worker.js"
+  }
+}
